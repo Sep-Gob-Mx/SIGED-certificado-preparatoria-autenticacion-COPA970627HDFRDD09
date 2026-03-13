@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-COPA970627HDFRDD09
+COPA970627HDFRDD09
